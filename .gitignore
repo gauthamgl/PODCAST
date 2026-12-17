@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Python bytecode & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Pipeline outputs & temporary docking artifacts
+pocket_results/
+pocket_comparison/
+outputs/
+*.pdbqt
+_raw_pdb_cache/
+2GS7.pdb
+2ITY.pdb
+2JIT.pdb

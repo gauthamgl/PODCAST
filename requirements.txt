@@ -1,0 +1,17 @@
+# Core scientific computing & plotting
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.10.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Structural biology & example preparation
+biopython>=1.81
+
+# Interactive 3D visualization (Colab / Jupyter)
+py3Dmol>=2.0.0
+
+# Optional: AutoDock Vina ligand preparation & docking
+rdkit>=2023.9.1
+meeko>=0.5.0
+vina>=1.2.5
